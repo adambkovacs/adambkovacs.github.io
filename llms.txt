@@ -1,8 +1,8 @@
 # Adam Kovacs
 
-> Adam Kovacs is the co-founder and Chief AI Strategist at AI Enablement Academy and the founder of The Talent Foundation. His work covers enterprise AI enablement, hands-on training, agentic workflows, talent intelligence and recruiting operations.
+> Adam Kovacs is the co-founder and Chief AI Strategist at AI Enablement Academy, Forward Deployed Agentic Engineer - Consulting Partner at Cognitum One, and International Ambassador of the Agentics Foundation. He helps teams redesign work with AI and helps companies deploy sovereign agentic AI infrastructure with self-learning ambient spatial intelligence.
 
-Adam helped start and scale AWS Talent Intelligence and trained more than 1,300 talent acquisition professionals at Amazon and AWS. He is Executive Director of OPEN Talent Society and a founding community member and international ambassador of the Agentics Foundation.
+Adam helped found and led AWS Talent Intelligence globally, delivered more than 300 research projects, and trained more than 1,300 recruiters at Amazon and AWS. He founded The Talent Foundation and is Executive Director of OPEN Talent Society.
 
 ## Profiles
 
@@ -14,6 +14,7 @@ Adam helped start and scale AWS Talent Intelligence and trained more than 1,300 
 
 ## Work with Adam
 
+- [Cognitum One consulting](https://www.cognitum.one/consulting): Discovery and deployment for sovereign agentic AI, private inference, agent orchestration and edge sensing.
 - [Enterprise AI enablement](https://aienablement.academy/enterprise): AI advisory, leadership offsites, champions programs and hands-on team events.
 - [Academy cohort programs](https://aienablement.academy/programs): Training in AI augmentation, automation and agentic AI.
 - [AI Impact Sessions](https://aienablement.academy/impact-sessions): Short, function-specific sessions for teams.
