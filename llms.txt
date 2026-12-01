@@ -27,6 +27,12 @@ Adam helped found and led AWS Talent Intelligence globally, delivered more than 
 - [Candidate Experience Feedback Benchmark](https://github.com/adambkovacs/candidate-experience-benchmark): Classification comparisons with 60 synthetic reviews and published evaluation evidence.
 - [Academy agent skills](https://github.com/AI-Enablement-Academy/agentic-marketplace): Public skills for recruiting workflows and AI assistant building.
 
+## Selected writing
+
+- [What happens when you run agents in parallel?](https://www.linkedin.com/feed/update/urn:li:share:7505293658917797888/): More execution capacity changes what you spend your day deciding and reviewing.
+- [How to measure AI impact beyond hours saved](https://www.linkedin.com/feed/update/urn:li:share:7505994968839258112/): A recruiting workflow example tracks human effort, review time, and output quality.
+- [What makes an AI agent useful in recruiting?](https://www.linkedin.com/feed/update/urn:li:share:7293335267074088960/): A look at autonomy and the recruiting tasks an agent could take on.
+
 ## Optional
 
 - [Academy GitHub guide](https://github.com/AI-Enablement-Academy/academy): Public Markdown guide to the Academy's offerings.
