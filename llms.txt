@@ -29,8 +29,10 @@ Adam helped found and led AWS Talent Intelligence globally, delivered more than 
 
 ## Selected writing
 
-- [What happens when you run agents in parallel?](https://www.linkedin.com/feed/update/urn:li:share:7505293658917797888/): More execution capacity changes what you spend your day deciding and reviewing.
-- [How to measure AI impact beyond hours saved](https://www.linkedin.com/feed/update/urn:li:share:7505994968839258112/): A recruiting workflow example tracks human effort, review time, and output quality.
+- [Why AI confidence can be misleading](https://www.linkedin.com/posts/adambkovacs_its-wild-to-see-the-dunningkruger-effect-activity-7526364988547063808-s-AC): An AI usage audit compares how people rate themselves with the features they actually use.
+- [Building an AI competency assessment](https://www.linkedin.com/posts/adambkovacs_were-launching-an-ai-competency-assessment-activity-7513646651371270145-1nCT): The Academy's assessment asks what people use AI for and recommends what to learn next.
+- [What happens when you run agents in parallel?](https://www.linkedin.com/posts/adambkovacs_on-a-normal-workday-i-have-codex-claude-activity-7505293659882524672-Bjen): More execution capacity changes what you spend your day deciding and reviewing.
+- [How to measure AI impact beyond hours saved](https://www.linkedin.com/posts/adambkovacs_your-team-finishes-an-ai-program-and-reports-activity-7505994971150319616-0tzg): A recruiting workflow example tracks human effort, review time, and output quality.
 - [What makes an AI agent useful in recruiting?](https://www.linkedin.com/feed/update/urn:li:share:7293335267074088960/): A look at autonomy and the recruiting tasks an agent could take on.
 
 ## Optional
