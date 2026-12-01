@@ -1,0 +1,33 @@
+# Adam Kovacs
+
+> Adam Kovacs is the co-founder and Chief AI Strategist at AI Enablement Academy and the founder of The Talent Foundation. His work covers enterprise AI enablement, hands-on training, agentic workflows, talent intelligence and recruiting operations.
+
+Adam helped start and scale AWS Talent Intelligence and trained more than 1,300 talent acquisition professionals at Amazon and AWS. He is Executive Director of OPEN Talent Society and a founding community member and international ambassador of the Agentics Foundation.
+
+## Profiles
+
+- [Adam Kovacs](https://adambkovacs.github.io/): Personal site with current work, experience, projects and contact links.
+- [GitHub profile](https://github.com/adambkovacs): Selected repositories and first-person professional summary.
+- [LinkedIn](https://www.linkedin.com/in/adambkovacs/): Professional experience and writing.
+- [AI Enablement Academy founder bio](https://aienablement.academy/about): Academy role, AWS experience and community roles.
+- [The Talent Foundation founder bio](https://talent.foundation/about): Talent intelligence, recruiting operations and speaking background.
+
+## Work with Adam
+
+- [Enterprise AI enablement](https://aienablement.academy/enterprise): AI advisory, leadership offsites, champions programs and hands-on team events.
+- [Academy cohort programs](https://aienablement.academy/programs): Training in AI augmentation, automation and agentic AI.
+- [AI Impact Sessions](https://aienablement.academy/impact-sessions): Short, function-specific sessions for teams.
+- [The Talent Foundation services](https://talent.foundation/services): Talent intelligence, recruiting systems and capability building.
+- [Contact AI Enablement Academy](https://aienablement.academy/contact): Enquiries about AI training and advisory.
+
+## Public projects
+
+- [Seine](https://github.com/adambkovacs/seine-agentic-search-orchestrator-plugin): Agentic research orchestration with evidence checks and confidence scoring.
+- [Candidate Experience Feedback Benchmark](https://github.com/adambkovacs/candidate-experience-benchmark): Classification comparisons with 60 synthetic reviews and published evaluation evidence.
+- [Academy agent skills](https://github.com/AI-Enablement-Academy/agentic-marketplace): Public skills for recruiting workflows and AI assistant building.
+
+## Optional
+
+- [Academy GitHub guide](https://github.com/AI-Enablement-Academy/academy): Public Markdown guide to the Academy's offerings.
+- [Academy llms.txt](https://aienablement.academy/llms.txt): Guide to AI Enablement Academy resources.
+- [The Talent Brief](https://talent.foundation/newsletter): Adam's writing about recruiting and talent intelligence.
