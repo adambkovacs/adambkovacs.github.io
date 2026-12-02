@@ -6,7 +6,7 @@ Adam helped found and led AWS Talent Intelligence globally, delivered more than 
 
 ## Profiles
 
-- [Adam Kovacs](https://adambkovacs.github.io/): Personal site with current work, experience, projects and contact links.
+- [Adam Kovacs](https://adamkovacs.bio/): Personal site with current work, experience, projects and contact links.
 - [GitHub profile](https://github.com/adambkovacs): Selected repositories and first-person professional summary.
 - [LinkedIn](https://www.linkedin.com/in/adambkovacs/): Professional experience and writing.
 - [AI Enablement Academy founder bio](https://aienablement.academy/about): Academy role, AWS experience and community roles.
